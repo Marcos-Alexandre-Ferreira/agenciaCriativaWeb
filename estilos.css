@@ -103,7 +103,7 @@ h6 {
     background-color: #d7ecfe;
 }
 
-#boxcontato {
+.boxcontato {
 
     display: grid;
     grid-template-columns: repeat(2, 1fr); /* Define 2 colunas de tamanhos iguais */
@@ -116,7 +116,7 @@ h6 {
 
 }
 
-#infcontato {
+.boxcontato__ul {
 
     justify-content: center;
     border-radius: 15px;
