@@ -117,7 +117,7 @@ h6 {
 }
 
 .contato__ul {
-
+    width: 100%;
     justify-content: center;
     border-radius: 15px;
     background-image: linear-gradient(to bottom,  #1feab7, #9e34db);
