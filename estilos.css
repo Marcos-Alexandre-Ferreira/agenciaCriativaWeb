@@ -14,7 +14,7 @@ body {
     flex-direction: column;
     min-height: 100vh;/*Garante que o body ocupe no minimo 100% da altura do viewport*/
 }
-.ulheader {
+.header__ul {
     display: flex;
     list-style: none; /* Remove as bolinhas/estilo de lista */
     padding: 0;       /* Remove o espaçamento interno padrão da ul */
@@ -30,11 +30,11 @@ body {
     background-color: #ffffff; /* Fundo opaco necessário para não transparecer o texto rolado */
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra para dar o efeito de flutuação */
     }
-.logo {
+.header__figure {
     width: 4vw;
     max-height: 8vh;
 }
-.imghome {
+.home__figure {
     max-height: 100vh;
     align-items: center;/* alinha os itens verticalmente*/
 }
@@ -48,14 +48,14 @@ figure img {
     height: auto;
     display: block;
 }
-.sobre {
+.sobre__article {
     margin: 2%;
     text-align: justify;
 }
-.servicos p {
+.servicos__p {
     text-align: center;
 }
-.ulservicos {
+.servicos__ul {
     display: grid;
     grid-template-columns: repeat(3, 1fr); /* Define 3 colunas de tamanhos iguais */
     grid-template-rows: repeat(3, 1fr);  /* Define 3 linhas de tamanhos iguais */  
@@ -64,7 +64,7 @@ figure img {
     list-style: none;
     margin: 1%;
 }
-.liservicos {
+.servicos__li {
     border: 2px solid #420000;
     border-radius: 15px;
     padding: 8%;
@@ -72,10 +72,10 @@ figure img {
     transition: background-color 0.5s ease;
     cursor: pointer; /* Transforma o ponteiro em "mãozinha" */
 }
-.liservicos:hover {
+.servicos__li:hover {
     background-color: #f8c1a9;  
 }
-.uldepoimentos {
+.depoimentos__ul {
     display: grid;
     grid-template-columns: repeat(2, 1fr); /* Define 2 colunas de tamanhos iguais */
     grid-template-rows: repeat(2, 1fr);  /* Define 2 linhas de tamanhos iguais */  
@@ -85,7 +85,7 @@ figure img {
     margin: 1%;
     justify-content: center;
 }
-.iconuser {
+.depoimentos__figure {
     max-width: 5%;
     border: 2px solid #1b0101;
     border-radius: 50%;
@@ -96,14 +96,14 @@ h6 {
     font-family: Arial, Helvetica, sans-serif;
     font-size: medium;
 }
-.lidepoimentos {
+.depoimentos__li {
     border: 2px solid #420000;
     border-radius: 15px;
     padding: 8%;
     background-color: #d7ecfe;
 }
 
-.boxcontato {
+.contato__section {
 
     display: grid;
     grid-template-columns: repeat(2, 1fr); /* Define 2 colunas de tamanhos iguais */
@@ -116,7 +116,7 @@ h6 {
 
 }
 
-.boxcontato__ul {
+.contato__ul {
 
     justify-content: center;
     border-radius: 15px;
