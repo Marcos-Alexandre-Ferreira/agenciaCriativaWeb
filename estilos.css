@@ -192,7 +192,7 @@ footer a:hover {
 
 /*Dispositivos pequenos (celulares, até 600px*/
 /*IMPORTANTE SEMPRE ESCREVER CORRETAMENTE*/
-@media (min-width: 375px) and (max-width: 600px) {
+@media (max-width: 600px) {
     body {
         background-color: #ffebee;
     }
