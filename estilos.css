@@ -134,7 +134,6 @@ ul li {
 }
 
 form {
-    width: 100%;
     justify-content: center;
     border-radius: 15px;
     background-image: linear-gradient(to bottom,  #ead91f, #db348a);
@@ -187,4 +186,62 @@ footer a {
 
 footer a:hover {
     text-decoration:  underline;
+}
+
+/*MEDIA QUERIES (breakpoints mantidos em px por solicitações)*/
+
+/*Dispositivos pequenos (celulares, até 600px*/
+/*IMPORTANTE SEMPRE ESCREVER CORRETAMENTE*/
+@media (max-width: 600px) {
+    body {
+        background-color: #ffebee;
+    }
+
+    h1{
+        font-size: 1.25rem; /*20px -> 1.25rem*/
+        color: #d32f2f
+    }
+
+    main {
+        width: 95%;
+        padding: 0.625rem; /*10px -> 0.625rem*/
+    }
+
+    .mobile-message {
+        display: block;
+        color: #d32f2f;
+        font-style: italic;
+    }
+}
+
+/*Dispositivos médios (tablets, 601px a 900px)*/
+@media (min-width: 601px) and (max-width: 900px) {
+    body {
+        background-color: #e8f5e9;
+    }
+
+    h1 {
+        color: #2e7d32;
+        font: 1.5em;/*24px -> 1.5rem*/
+    }
+    main {
+        width: 80%;
+    }
+}
+
+/*Dispositivos grandes (desktops, acima de 900px)*/
+@media (min-width: 901px) {
+    body {
+        background-color: #e3f2fd;
+    }
+
+    h1 {
+        color: #1565c0;
+        font-size: 1.75rem; /*28px -> 1.75rem*/
+    }
+
+    main {
+        width: 70%;
+        max-width: 62.5rem; /*1000px -> 62.5rem*/
+    }
 }
